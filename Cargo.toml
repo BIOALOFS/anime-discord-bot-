@@ -2,6 +2,7 @@
 name = "anpot"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 
 [features]
 # Faster allocator than musl's default; enabled by default so release/static builds use it.
